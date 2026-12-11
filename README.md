@@ -1,43 +1,122 @@
-# Python Projects
+# 🐍 Python Projects Portfolio
 
-Three command-line projects I built to practice Python, working with data, and validating user input. Both use the Python standard library, so there are no third-party packages to install.
+![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)
+![Projects](https://img.shields.io/badge/Projects-3-green)
+![Status](https://img.shields.io/badge/Status-Actively%20Learning-orange)
 
-## 1. Employee Management System
+## 👋 About Me
 
-[View the Python script](employee_management.py)
+Hi, I'm **Pasumbon Kumar**, an aspiring Python Developer from India.
 
-Add, list, search, and delete employee records, or update an employee's salary. The app stores records in a local SQLite database.
+I am passionate about programming, software development and problem-solving. This repository showcases my practical Python projects and my progress as a developer.
 
-From the repository root, run:
+## 🚀 Projects
 
-```sh
+### 01 — Employee Management System
+
+A command-line application for managing employee records.
+
+**Features:**
+- Add, view, search and delete employees.
+- Update employee salaries.
+- Store records using SQLite.
+- Validate user input and handle errors.
+
+**Technologies:** Python, SQLite, SQL.
+
+[View Project](employee_management.py)
+
+### 02 — Secure Login System
+
+A Python application that demonstrates user authentication and password protection.
+
+**Features:**
+- User registration and login.
+- Password reset using a recovery PIN.
+- Salted PBKDF2 password hashing.
+- Local JSON data storage.
+- Input validation.
+
+**Technologies:** Python, JSON, Hashlib, HMAC.
+
+[View Project](Project-2-Secure-Login/)
+
+### 03 — Banking Transaction System
+
+A simple banking simulation built using object-oriented programming.
+
+**Features:**
+- Deposit and withdraw money.
+- Check account balance.
+- Prevent invalid transactions.
+- Handle insufficient balance and input errors.
+
+**Technologies:** Python, OOP, Exception Handling.
+
+[View Project](Project-3-Banking-Transaction-System/)
+
+## 🛠️ Technical Skills
+
+- Python Programming
+- Object-Oriented Programming (OOP)
+- Exception Handling
+- SQLite and SQL
+- JSON File Handling
+- Password Hashing
+- Input Validation
+- GitHub
+
+## 💻 Getting Started
+
+Install Python 3 and clone this repository:
+
+```bash
+git clone https://github.com/pasumbon-kumar/python-projects.git
+cd python-projects
+```
+
+Run the Employee Management System:
+
+```bash
 python employee_management.py
 ```
 
-## 2. Login and Registration Demo
+Run the Secure Login System:
 
-[View the project guide](Project-2-Secure-Login/README.md)
-
-Register a local account, sign in, or reset a password using a recovery PIN. The demo stores salted hashes in a local JSON file, not plain-text passwords or PINs. It's a learning project, not a production login service. Use sample credentials only.
-
-From the repository root, run:
-
-```sh
-cd Project-2-Secure-Login
-python main.py
+```bash
+python Project-2-Secure-Login/main.py
 ```
 
-## 3. Banking Transaction System
+Run the Banking Transaction System:
 
-[View the Python script](Project-3-Banking-Transaction-System/main.py)
-
-Practice deposits, withdrawals, balance checks, and input validation in a command-line demo. It starts with a sample balance of 5,000 rupees and resets on restart. This is a learning project and does not connect to any bank.
-
-From the repository root, run:
-
-```sh
-cd Project-3-Banking-Transaction-System
-python main.py
+```bash
+python Project-3-Banking-Transaction-System/main.py
 ```
 
-If your system uses `python3`, substitute it for `python` in the commands above.
+No external Python packages are required.
+
+## 🎯 Career Goals
+
+- Become a skilled Python Developer.
+- Learn backend development and APIs.
+- Build practical software applications.
+- Explore internship and entry-level IT opportunities.
+- Improve my problem-solving skills.
+
+## 📌 Project Note
+
+These projects are built for learning and demonstration purposes. The login system is not intended for production use, and the banking system does not process real money.
+
+## 👨‍💻 Developer
+
+**Pasumbon Kumar**
+
+Aspiring Python Developer | Continuous Learner
+
+[Visit My GitHub Profile](https://github.com/pasumbon-kumar)
+
+⭐ If you find my projects useful, consider starring this repository.
+
+---
+
+*Learning. Building. Improving every day.*
