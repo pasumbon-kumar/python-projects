@@ -1,6 +1,6 @@
 # Python Projects
 
-Two command-line projects I built to practice Python, working with data, and validating user input. Both use the Python standard library, so there are no third-party packages to install.
+Three command-line projects I built to practice Python, working with data, and validating user input. Both use the Python standard library, so there are no third-party packages to install.
 
 ## 1. Employee Management System
 
@@ -24,6 +24,19 @@ From the repository root, run:
 
 ```sh
 cd Project-2-Secure-Login
+python main.py
+```
+
+## 3. Banking Transaction System
+
+[View the Python script](Project-3-Banking-Transaction-System/main.py)
+
+Practice deposits, withdrawals, balance checks, and input validation in a command-line demo. It starts with a sample balance of 5,000 rupees and resets on restart. This is a learning project and does not connect to any bank.
+
+From the repository root, run:
+
+```sh
+cd Project-3-Banking-Transaction-System
 python main.py
 ```
 
